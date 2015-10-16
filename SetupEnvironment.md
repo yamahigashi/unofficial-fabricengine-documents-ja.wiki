@@ -8,6 +8,7 @@
 * Forkしたレポジトリページに行き
 * ローカルに Clone しソースを取得（SourceTree 便利です）
 
+[このへん](http://lab.planetleaf.com/git/fork-repository-github-01-tracking.html)など参考に
 
 ***
 
